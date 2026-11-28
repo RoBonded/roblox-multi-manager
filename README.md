@@ -8,7 +8,7 @@
 
 Windows 10 / 11 · Free & open source · MIT license
 
-[**⬇ Download the latest version**](../../releases/latest)
+[**⬇ Download the latest version**](../../releases/latest) · [**🌐 Website**](https://robonded.github.io/roblox-multi-manager/)
 
 <img src="docs/main.png" alt="Roblox Multi Manager">
 
