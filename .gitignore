@@ -12,3 +12,7 @@ dist/
 *.zip
 .venv/
 venv/
+
+# Netlify / local tools
+.netlify/
+.claude/
