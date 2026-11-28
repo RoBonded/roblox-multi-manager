@@ -1,0 +1,14 @@
+# Your logins and personal state - NEVER commit these
+accounts.json
+roblox_settings_backup.json
+*.lnk
+
+# Python / build output
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.zip
+.venv/
+venv/
